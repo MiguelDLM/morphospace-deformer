@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "morphospace_deformer"
+version = "0.1.0"
+name = "Morphospace Deformer"
+tagline = "Continuous PC-score mesh deformation from geometric morphometrics"
+maintainer = "Miguel Diaz de Leon <migueldlm1307@gmail.com>"
+type = "add-on"
+
+tags = ["Mesh", "Modeling"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+# Pure-python add-on: numpy ships with Blender, no external wheels needed.
+platforms = ["windows-x64", "macos-arm64", "macos-x64", "linux-x64"]
